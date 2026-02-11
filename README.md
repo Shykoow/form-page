@@ -1,20 +1,10 @@
-# Form Page Project
+# Form Page
 
-A simple **Sign-Up Page** built with HTML, Tailwind CSS, and JavaScript featuring:
+A simple **Sign-Up form** built with HTML, Tailwind CSS, and JavaScript.  
 
-- Registration form with **Username, Password, and Email** fields
-- **Show/Hide password** toggle with an eye icon
-- **Error and success messages** displayed as pop-ups with overlay
+Features:  
+- **Username, Email, and Password** input fields  
+- **Show/Hide password** toggle with an interactive eye icon  
+- **Real-time validation** and pop-up messages for errors and successful registration  
 
----
-
-## Features
-
-- Responsive design with **Tailwind CSS**
-- Form validation:
-  - All fields required
-  - Password must be at least 6 characters
-- Success message after registration
-- **Toggle Password** with interactive eye icon
-- Smooth animations for error messages and overlay
-- Ready to deploy on **GitHub Pages**
+🔗 **Live Demo:** [Click here to view](https://shykoow.github.io/form-page/)
